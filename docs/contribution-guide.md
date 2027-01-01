@@ -16,7 +16,7 @@ Before preparing a submission, confirm:
 
 ## 📝 Editing `data/projects.yml`
 
-All project records are stored in `data/projects.yml`. Add your new project entry using the YAML structure below:
+All project records are stored in `data/projects.yml`. Add your new project entry using the YAML structure below (see [project-format.md](project-format.md) and [categories.md](categories.md) for the full field reference and valid category IDs):
 
 ```yaml
   - id: app-name                      # Required: lowercase alphanumeric and hyphens
@@ -38,7 +38,7 @@ All project records are stored in `data/projects.yml`. Add your new project entr
 
 ## 🎨 Adding the Icon
 
-Place your icon in `icons/project-icons/`:
+Place your icon in `icons/project-icons/` (see [icon-guide.md](icon-guide.md) for sizing and optimization details):
 - **Format**: SVG preferred (vector scalable); PNG accepted (min 256x256).
 - **Naming**: Must strictly match the `id` field (e.g. `icons/project-icons/<id>.svg`).
 - Check that the image renders with a transparent background and square aspect ratio.
